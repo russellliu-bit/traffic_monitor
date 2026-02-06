@@ -1,0 +1,6 @@
+{
+  "name": "seo-traffic-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Domain traffic & SEO analyzer — Vercel serverless"
+}
